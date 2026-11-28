@@ -1,14 +1,12 @@
 # Indian Airlines Data Analytics — Power BI Report
 
-An interactive Power BI dashboard analyzing Indian airline operations, passenger volume, monthly trends, airline ratings, and estimated profitability.
+An interactive Power BI report and template analyzing Indian airline operations, passenger volume, monthly trends, airline ratings, and estimated profitability after data cleaning and null-value handling.
 
 ## Dashboard Preview
 
 <p align="center">
-  <img src="./dashboard.png" alt="Indian Airlines Power BI Dashboard" width="100%" />
+  <img src="./Screenshot%202026-11-28%20213809.png" alt="Indian Airlines Power BI Dashboard" width="100%" />
 </p>
-
-> **Important:** Make sure your dashboard screenshot file is uploaded in the **root folder** of your repository (`https://github.com/ShashankNalkande1/powerbi-report-airlines-data-analytics-learn`) and named **`dashboard.png`** (exact case-sensitive match).
 
 ## Key Highlights & Visuals
 
@@ -23,15 +21,15 @@ An interactive Power BI dashboard analyzing Indian airline operations, passenger
 
 ```text
 powerbi-report-airlines-data-analytics-learn/
-├── dashboard.png
-├── *.pbix
+├── Screenshot 2026-11-28 213809.png
+├── airplane_updated.pbit
 └── README.md
 ```
 
 ## How to View
 
-1. Clone or download this repository.
-2. Open the `.pbix` file in **Power BI Desktop** to interact with visuals and measures.
+1. Clone or download this repository (`https://github.com/ShashankNalkande1/powerbi-report-airlines-data-analytics-learn`).
+2. Open **`airplane_updated.pbit`** in **Power BI Desktop** to load the report template and interact with visuals and measures.
 3. View the full dashboard screenshot directly above on GitHub.
 
 ## Author
